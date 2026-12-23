@@ -1,5 +1,7 @@
 # DualPC Audio Bridge
 
+<img width="329" height="609" alt="image" src="https://github.com/user-attachments/assets/fefd5ba5-6343-42aa-a1b0-47916b19b9f9" />
+
 [**简体中文**](README.md) · [English](README.en.md)
 
 轻量、独立的 Windows 双电脑直播音频桥接工具。
